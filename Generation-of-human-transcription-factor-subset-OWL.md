@@ -20,5 +20,5 @@
 * Notes: The classification of transcription factors are based on HTF but the PR labels and definitions for the transcription factors are used in EGO when they are available.
 
 ### 5. Clean up
-* Remove unused HTF categories retrieve using Ontofox and clean up term Hierarchy based on ontology principal (e.g. not ontology terms that are classified as "other")
+* Remove unused HTF categories retrieved using Ontofox and non-ontological categories (e.g. terms that are classified as "other")
 * The initial EGO transcription factors OWL file is [Encode_HTF.owl](https://github.com/EGO-ontology/EGO/blob/master/ontology/src/Encode_HTF/Encode_HTF.owl)
